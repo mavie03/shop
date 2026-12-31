@@ -1,0 +1,45 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is a 100Ah Battery Really 100Ah? Usable Capacity Explained | Malachi Smith</title><meta name="description" content="A 100Ah camper battery rarely gives you 100Ah. See usable capacity for lithium vs AGM, with a hand-checked example for a 4WD or camper trailer.">
+<link rel="canonical" href="https://mavie03.github.io/shop/a/is-a-100ah-battery-really-100ah-usable-capacity-explained/">
+<style>:root{--bg:#fffaf5;--text:#1f1720;--muted:#6b5f6e;--brand:#ff2e93;--card:#fff;--border:#eadde5}
+@media (prefers-color-scheme:dark){:root{--bg:#120d14;--text:#f6eef8;--muted:#a898b0;--card:#1c151f;--border:#30263a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main,header,footer{max-width:760px;margin:0 auto;padding:16px}header a{color:var(--text);text-decoration:none;font-weight:700}
+a{color:var(--brand)}h1{line-height:1.2}.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px;margin:14px 0}
+.price{font-size:1.4rem;font-weight:700}.buy{display:inline-block;background:var(--brand);color:#fff;padding:12px 22px;border-radius:999px;
+text-decoration:none;font-weight:700}.muted{color:var(--muted)}footer{color:var(--muted);font-size:.9rem;border-top:1px solid var(--border);margin-top:32px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}code{background:var(--border);padding:0 4px;border-radius:4px}
+img{max-width:100%;height:auto}.shot{border:1px solid var(--border);border-radius:12px;display:block}figure{margin:14px 0}figcaption{font-size:.9rem}
+a.card{display:block;color:var(--text);text-decoration:none}a.card .thumb{border-radius:10px;margin-bottom:8px;display:block}</style></head><body>
+<header><a href="https://mavie03.github.io/shop/">Malachi Smith</a></header><main><h1>Is a 100Ah Battery Really 100Ah? Usable Capacity Explained</h1><p><strong>Short answer:</strong> no. A 100Ah label is the battery&#x27;s total capacity, not what you should use. With the assumptions below, a 100Ah lithium battery gives about 90Ah usable (1,080 Wh). A 100Ah AGM gives about 50Ah usable (600 Wh). Same label, nearly double the difference in real use.</p>
+<p>Usable percentages are general rules of thumb, not figures from one manufacturer. Check your own battery&#x27;s datasheet for its recommended depth of discharge.</p>
+<h3>Quick comparison (100Ah at 12V nominal)</h3>
+<p>| | Lithium (LiFePO4) | AGM | |---|---|---| | Assumed usable share | 90% | 50% | | Usable Ah | 90 Ah | 50 Ah | | Usable Wh (Ah x 12V) | 1,080 Wh | 600 Wh |</p>
+<p>Check: 100 x 0.9 = 90 Ah; 90 x 12 = 1,080 Wh. 100 x 0.5 = 50 Ah; 50 x 12 = 600 Wh.</p>
+<h3>Why the label overstates what you can use</h3>
+<p>Amp hours measure how much charge a battery holds. They don&#x27;t say how much of it you can take out without shortening its life.</p>
+<ul><li><strong>AGM and other lead-acid types</strong> last longer if you avoid draining them deeply. Many owners plan on using roughly half. Going lower is possible, but expect fewer years of service.</li><li><strong>Lithium (LiFePO4)</strong> tolerates deep discharge well, so most of the label is usable. The battery management system (BMS) may cut out before the very bottom, which is why 90% is a sensible planning figure rather than 100%.</li><li><strong>Voltage is nominal.</strong> We use 12V to convert Ah to Wh. Real voltage moves up and down with charge, so treat Wh figures as planning numbers.</li></ul>
+<h3>Worked example: a weekend 4WD setup</h3>
+<p>These loads are illustrative assumptions. Swap in your own.</p>
+<p>| Load | Assumption | Wh per day | |---|---|---| | Compressor fridge | 40 Ah/day x 12V | 480 | | LED lights | 6 W x 6 h | 36 | | Water pump | 48 W x 0.5 h | 24 | | Phones and small USB gear | | 20 | | <strong>Total</strong> | | <strong>560 Wh</strong> (about 46.7 Ah at 12V) |</p>
+<p>Check: 480 + 36 + 24 + 20 = 560. 560 / 12 = 46.7.</p>
+<h4>Battery needed for days without any charging</h4>
+<p>Divide your daily Wh by the usable share, then by 12 to get Ah.</p>
+<p>| Days with no charge | Daily need x days | Lithium at 90% | AGM at 50% | |---|---|---|---| | 1 | 560 Wh | 622 Wh, 51.8 Ah | 1,120 Wh, 93.3 Ah | | 2 | 1,120 Wh | 1,244 Wh, 103.7 Ah | 2,240 Wh, 186.7 Ah | | 3 | 1,680 Wh | 1,867 Wh, 155.6 Ah | 3,360 Wh, 280 Ah |</p>
+<p>Check one row: 1,120 / 0.9 = 1,244; 1,244 / 12 = 103.7. And 1,120 / 0.5 = 2,240; 2,240 / 12 = 186.7.</p>
+<p>So for two days with zero charging, this load wants a battery around 105Ah in lithium, or around 190Ah in AGM (rounded up). That is why people compare batteries by usable Wh, not by the label.</p>
+<h4>What the same 100Ah battery gives you</h4>
+<ul><li>Lithium: 1,080 / 560 = about 1.9 days.</li><li>AGM: 600 / 560 = about 1.07 days.</li></ul>
+<p>These ignore any charging, so solar or driving extends them. They also ignore losses and margin, so real life will be a little worse. Many people add a 10 to 20 percent safety margin (our suggestion, not a standard).</p>
+<h3>Common traps</h3>
+<ul><li><strong>Comparing a lithium and an AGM by price per Ah.</strong> Compare price per usable Ah or Wh instead.</li><li><strong>Forgetting the fridge is most of the load.</strong> In this example it is 480 of 560 Wh, about 86%.</li><li><strong>Ignoring temperature.</strong> Cold can limit lithium charging. Hot weather raises fridge use. Both shift your real numbers.</li><li><strong>Mixing units.</strong> A watt-hour is not an amp hour. Multiply Ah by voltage to get Wh.</li><li><strong>Sizing the battery but not the charging.</strong> Usable capacity only helps if solar or a DC-DC charger can refill it. Check the battery&#x27;s maximum charge current, and make sure solar amps plus DC-DC amps stay under it.</li></ul>
+<h3>What about charging?</h3>
+<p>Once you know usable Wh per day, solar and DC-DC sizing follow from the same number. Solar output depends on location, season, shade, dust and panel tilt, so use a long-term sun-hour figure for the darkest month you&#x27;ll travel in, and be conservative. Cable sizes and fuse ratings for the wiring need a licensed auto-electrician. In caravans, the installation should follow AS/NZS 3001.2. Anything 240V or mains needs a licensed electrician.</p>
+<h3>Where the 12V Power Plan Kit fits</h3>
+<p>If you&#x27;d rather not do the table by hand, the <a href="https://mavie03.github.io/shop/p/12v-power-plan-kit-for-australian-caravans-camper-trailers-a/">12V Power Plan Kit</a> (A$24.00) includes an offline HTML calculator where you enter your fridge, lights, pump and gear. You pick a region and season and it gives daily Wh, battery Ah, solar watts and DC-DC size, with margins you can change. It also has a buyer guide with a worked 4WD and camper trailer example, and a CSV parts checklist for comparing prices.</p>
+<p>Limits: it is general information, not electrical design or installation advice. It has no cable sizes or fuse ratings, and it isn&#x27;t personalised. Free retailer calculators exist too; the kit adds Australian conditions, a worked example and a checklist in one place. It was written with AI assistance and tested and reviewed before sale. There&#x27;s a 30-day money-back guarantee, in addition to your rights under the Australian Consumer Law.</p>
+<h3>Sources</h3>
+<p>No external figures are used. The usable-capacity percentages (90% lithium, 50% AGM) are general rules of thumb and assumptions, and all load figures are illustrative. Confirm against your battery&#x27;s datasheet.</p><div class="card"><strong>12V Power Plan Kit for Australian Caravans, Camper Trailers and 4WDs</strong><p class="muted">Work out your battery, solar and DC-DC charger size in minutes, with Australian-conditions notes and a shopping checklist.</p><a class="buy" href="https://mavie03.github.io/shop/p/12v-power-plan-kit-for-australian-caravans-camper-trailers-a/">See it: A$24.00</a></div></main>
+<footer><p>Malachi Smith, Alice Springs, Australia. Questions: <a href="mailto:adminapexinventions@gmail.com">adminapexinventions@gmail.com</a>.
+<a href="https://mavie03.github.io/shop/refunds/">Refunds</a> · <a href="https://mavie03.github.io/shop/terms/">Terms</a> ·
+<a href="https://mavie03.github.io/shop/privacy/">Privacy</a>. Prices in AUD. Made with care, with help from AI tools.</p></footer></body></html>
